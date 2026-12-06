@@ -1,15 +1,15 @@
 {
-  "version": "0.3.16",
+  "version": "0.3.18",
   "description": "Terminal YouTube Music player",
   "homepage": "https://github.com/involvex/youtube-music-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/involvex/youtube-music-cli/releases/download/v0.3.16/youtube-music-cli-windows-x64.exe",
-        "https://github.com/involvex/youtube-music-cli/releases/download/v0.3.16/ymc-win32.exe"
+        "https://github.com/involvex/youtube-music-cli/releases/download/v0.3.18/youtube-music-cli-windows-x64.exe",
+        "https://github.com/involvex/youtube-music-cli/releases/download/v0.3.18/ymc-win32.exe"
       ],
-      "hash": ["57ef3bd4885247c65e45fd2aeb0c6dd5e82f79dcb0315ba0dbf80b555152d248", "1470112c31fb98a22019040137773bf09bd5de7e7be7b5d38dffe9ee912a547a"],
+      "hash": ["6ea5caed003a5588e0b4d5a4a1708647d823b25e20c786c8e53d920a77155928", "1470112c31fb98a22019040137773bf09bd5de7e7be7b5d38dffe9ee912a547a"],
       "bin": [
         ["youtube-music-cli-windows-x64.exe", "youtube-music-cli"],
         ["youtube-music-cli-windows-x64.exe", "ymc"],
@@ -24,8 +24,8 @@
     "architecture": {
       "64bit": {
         "url": [
-          "https://github.com/involvex/youtube-music-cli/releases/download/v0.3.16/youtube-music-cli-windows-x64.exe",
-          "https://github.com/involvex/youtube-music-cli/releases/download/v0.3.16/ymc-win32.exe"
+          "https://github.com/involvex/youtube-music-cli/releases/download/v0.3.18/youtube-music-cli-windows-x64.exe",
+          "https://github.com/involvex/youtube-music-cli/releases/download/v0.3.18/ymc-win32.exe"
         ]
       }
     }
